@@ -4,7 +4,7 @@
 
 組員：60308001E周映竹，yingchu945@gmail.com
 
-組員：60208014E林芷瑜，redy-lin@hotmail.com
+組員：60208014E林芷瑜，redy_lin@hotmail.com
 
 組員：D10311001張曉東，hsiao.tung.chang.tw@gmail.com
 
